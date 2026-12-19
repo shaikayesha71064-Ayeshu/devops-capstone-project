@@ -3,26 +3,32 @@
 
 ## User Story
 
-**As a** [type of user]
+As a [type of user],
+I need [some goal or feature],
+So that [some benefit or value].
 
-**I want** [some goal or functionality]
+## Details
 
-**So that** [some benefit or value]
+- **Story Title:** [Enter the user story title]
+- **Priority:** [High / Medium / Low]
+- **Estimate:** [Small / Medium / Large]
+- **Status:** [New / In Progress / Done]
 
 ## Acceptance Criteria
 
-- Given [initial context]
-- When [action is performed]
-- Then [expected result]
+### Scenario 1: Successful completion
 
-## Priority
+Given [a specific starting condition],
+When [an action is performed],
+Then [the expected result should occur].
 
-[High / Medium / Low]
+### Scenario 2: Unsuccessful completion
 
-## Story Points
-
-[Estimated effort]
+Given [a specific starting condition],
+When [an invalid action is performed],
+Then [an appropriate error message should be displayed].
 
 ## Notes
 
-[Any additional information or requirements]
+- Add any additional requirements here.
+- Include technical details if necessary.
